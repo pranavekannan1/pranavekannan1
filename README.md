@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.png" alt="Pranave Kannan" width="100%" />
+  <img src="profile-banner.png" alt="Pranave Kannan" width="100%" />
 </p>
 
 <p align="center">
