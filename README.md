@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.png" alt="Pranave Kannan — Reality is an interface. Curiosity is the runtime." width="100%" />
+  <img src="assets/profile-banner.png" alt="Pranave Kannan" width="100%" />
 </p>
 
 <p align="center">
@@ -9,8 +9,6 @@
 </p>
 
 <h1 align="center">PRANAVE KANNAN</h1>
-
-<h3 align="center">Reality is an interface. Curiosity is the runtime.</h3>
 
 <p align="center">
   <code>observe();</code> &nbsp;
@@ -87,11 +85,11 @@ class Pranave:
 
 | Inclination | Interpretation |
 |---|---|
-| ⌨️ **Technology & Software** | Investigating artificial mechanisms, from elementary computational instructions to elaborate distributed systems. |
-| 🤖 **Artificial Intelligence** | Exploring computational models, information retrieval, human knowledge, and autonomous software. |
-| 🎨 **Visual Composition** | Experimenting with typography, visual hierarchy, interface aesthetics, and digital experiences. |
-| 🧩 **Problem Solving** | Decomposing complicated problems into smaller propositions that can be systematically investigated. |
-| 🌐 **Linguistic Experiments** | Transforming uncomplicated English sentences into unnecessarily elaborate lexical constructions. |
+| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Alien%20Monster.png" width="25" alt="Alien monster" /> **Technology & Software** | Investigating artificial mechanisms, from elementary computational instructions to elaborate distributed systems. |
+| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="25" alt="Robot" /> **Artificial Intelligence** | Exploring computational models, information retrieval, human knowledge, and autonomous software. |
+| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Crystal%20Ball.png" width="25" alt="Crystal ball" /> **Visual Composition** | Experimenting with typography, visual hierarchy, interface aesthetics, and digital experiences. |
+| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Brain.png" width="25" alt="Brain" /> **Problem Solving** | Decomposing complicated problems into smaller propositions that can be systematically investigated. |
+| <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Comet.png" width="25" alt="Comet" /> **Linguistic Experiments** | Transforming uncomplicated English sentences into unnecessarily elaborate lexical constructions. |
 
 ---
 
