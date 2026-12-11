@@ -8,8 +8,6 @@
   <img src="https://img.shields.io/badge/BUILD-0x7F800000-7C3AED?style=for-the-badge" alt="Build infinity" />
 </p>
 
-<h1 align="center">PRANAVE KANNAN</h1>
-
 <p align="center">
   <code>observe();</code> &nbsp;
   <code>question();</code> &nbsp;
