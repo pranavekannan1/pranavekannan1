@@ -1,6 +1,14 @@
-&#x20;\<p align="center">   \<img src="assets/profile-banner.png" alt="Pranave Kannan — Reality is an interface. Curiosity is the runtime." width="100%" /> \</p>
+\<!-- PRANAVE KANNAN | GITHUB PROFILE -->
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=pranavekannan1&label=PROFILE+OBSERVATIONS&color=8B5CF6&style=for-the-badge](https://komarev.com/ghpvc/?username=pranavekannan1\&label=PROFILE+OBSERVATIONS\&color=8B5CF6\&style=for-the-badge)" alt="Profile views" />   \<img src="[https://img.shields.io/badge/STATUS-EXPERIMENTING-06B6D4?style=for-the-badge](https://img.shields.io/badge/STATUS-EXPERIMENTING-06B6D4?style=for-the-badge)" alt="Experimenting" />   \<img src="[https://img.shields.io/badge/BUILD-0x7F800000-7C3AED?style=for-the-badge](https://img.shields.io/badge/BUILD-0x7F800000-7C3AED?style=for-the-badge)" alt="Build infinity" /> \</p>
+\<p align="center">
+&#x20; \<img src="assets/profile-banner.png" alt="Pranave Kannan — Reality is an interface. Curiosity is the runtime." width="100%" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=pranavekannan1&label=PROFILE+OBSERVATIONS&color=8B5CF6&style=for-the-badge](https://komarev.com/ghpvc/?username=pranavekannan1\&label=PROFILE+OBSERVATIONS\&color=8B5CF6\&style=for-the-badge)" alt="Profile views" />
+&#x20; \<img src="[https://img.shields.io/badge/STATUS-EXPERIMENTING-06B6D4?style=for-the-badge](https://img.shields.io/badge/STATUS-EXPERIMENTING-06B6D4?style=for-the-badge)" alt="Experimenting" />
+&#x20; \<img src="[https://img.shields.io/badge/BUILD-0x7F800000-7C3AED?style=for-the-badge](https://img.shields.io/badge/BUILD-0x7F800000-7C3AED?style=for-the-badge)" alt="Build infinity" />
+\</p>
 
 \<h1 align="center">PRANAVE KANNAN\</h1>
 
@@ -70,9 +78,13 @@ class Pranave:
 ### `0x7F800000` — Beyond the Representable
 
 - **The pursuit of understanding:** An indefinitely continuing attempt to comprehend the systems, mechanisms, and phenomena that constitute the observable universe, despite the rather inconvenient limitation of having only one lifetime.
+
 - **The art of deconstruction:** Observing complex systems, identifying their constituent mechanisms, and reconstructing their underlying logic into comprehensible mental models.
+
 - **The experimental imperative:** Treating unfamiliar technologies as opportunities for investigation rather than intimidating collections of undocumented abstractions.
+
 - **The constructive instinct:** Transforming imagination into executable propositions, functional applications, and occasionally unnecessarily ambitious side projects.
+
 - **The preservation of absurdity:** Maintaining a healthy appreciation for intellectual humour, unconventional observations, and unnecessarily elaborate explanations of ordinary phenomena.
 
 ---
@@ -195,17 +207,7 @@ My preferred engineering exercises generally originate from an innocent question
 
 *The physical world is not the only place where an identity can maintain an address.*
 
-\<p align="center">
-&#x20; \<a href="[https://pranavekannan1.github.io/](https://pranavekannan1.github.io/)">
-&#x20;   \<img src="[https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=firefoxbrowser&logoColor=white](https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge\&logo=firefoxbrowser\&logoColor=white)" alt="Portfolio" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/pranave-kannan-872183287/](https://www.linkedin.com/in/pranave-kannan-872183287/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/pranavekannan1](https://github.com/pranavekannan1)">
-&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-111827?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://pranavekannan1.github.io/](https://pranavekannan1.github.io/)">     \<img src="[https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=firefoxbrowser&logoColor=white](https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge\&logo=firefoxbrowser\&logoColor=white)" alt="Portfolio" />   \</a>   \<a href="[https://www.linkedin.com/in/pranave-kannan-872183287/](https://www.linkedin.com/in/pranave-kannan-872183287/)">     \<img src="[https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/pranavekannan1](https://github.com/pranavekannan1)">     \<img src="[https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-111827?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a> \</p>
 
 ---
 
@@ -233,13 +235,8 @@ An excellent reason to keep building.
 
 ---
 
-\<p align="center">
-&#x20; \<sub>This document is a human-readable serialization of thoughts, experiments, and computational curiosities — translated from electrical impulses into character encodings and subsequently interpreted by a silicon-based rendering apparatus.\</sub>
-\</p>
+\<p align="center">   \<sub>This document is a human-readable serialization of thoughts, experiments, and computational curiosities — translated from electrical impulses into character encodings and subsequently interpreted by a silicon-based rendering apparatus.\</sub> \</p>
 
-\<p align="center">
-&#x20; \<strong>© 2026 · PRANAVE KANNAN\</strong>
-&#x20; \<br />
-&#x20; \<sub>QUESTION THE SYSTEM. UNDERSTAND THE MECHANISM. REDEFINE THE POSSIBILITIES.\</sub>
-\</p>
+\<p align="center">   \<strong>© 2026 · PRANAVE KANNAN\</strong>   \<br />   \<sub>QUESTION THE SYSTEM. UNDERSTAND THE MECHANISM. REDEFINE THE POSSIBILITIES.\</sub> \</p>
+
 
