@@ -163,14 +163,27 @@ My preferred engineering exercises generally originate from an innocent question
 ### ◈ Annual Contribution Topography
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pranavekannan1&bg_color=0B1020&color=C4B5FD&line=8B5CF6&point=22D3EE&area=true&area_color=312E81&hide_border=true&custom_title=THE%20CONTRIBUTION%20TIMELINE" width="100%" alt="GitHub contribution timeline" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=pranavekannan1&bg_color=0B1020&color=C4B5FD&line=8B5CF6&point=22D3EE&area=true&area_color=312E81&hide_border=true&custom_title=THE%20CONTRIBUTION%20TIMELINE"
+    width="100%"
+    alt="GitHub contribution timeline"
+  />
 </p>
 
 ### ◈ Computational Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=pranavekannan1&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B1020&title_color=C4B5FD&text_color=CBD5E1&icon_color=22D3EE&rank_icon=github" alt="GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranavekannan1&layout=compact&hide_border=true&bg_color=0B1020&title_color=C4B5FD&text_color=CBD5E1" alt="Most used programming languages" />
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api?username=pranavekannan1&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B1020&title_color=C4B5FD&text_color=CBD5E1&icon_color=22D3EE&rank_icon=github"
+    alt="GitHub statistics"
+  />
+
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranavekannan1&layout=compact&hide_border=true&bg_color=0B1020&title_color=C4B5FD&text_color=CBD5E1"
+    alt="Most used programming languages"
+  />
 </p>
 
 ### ◈ Temporal Commit Distribution
