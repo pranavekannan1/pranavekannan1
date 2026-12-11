@@ -1,12 +1,6 @@
-\<!-- ═══════════════════════════════════════════════════════════════ -->
+&#x20;\<p align="center">   \<img src="assets/profile-banner.png" alt="Pranave Kannan — Reality is an interface. Curiosity is the runtime." width="100%" /> \</p>
 
-\<!--                    PRANAVE KANNAN                              -->
-
-\<!-- ═══════════════════════════════════════════════════════════════ -->
-
-\<p align="center">   \<img src="assets/profile-banner.png" alt="Pranave Kannan — Reality is an interface. Curiosity is the runtime." width="100%" /> \</p>
-
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=pranavekannan1&label=PROFILE+OBSERVATIONS&color=8B5CF6&style=for-the-badge](https://komarev.com/ghpvc/?username=pranavekannan1\&label=PROFILE+OBSERVATIONS\&color=8B5CF6\&style=for-the-badge)" alt="Profile views" />   \<img src="[https://img.shields.io/badge/STATUS-EXPERIMENTING-06B6D4?style=for-the-badge](https://img.shields.io/badge/STATUS-EXPERIMENTING-06B6D4?style=for-the-badge)" alt="Status: experimenting" />   \<img src="[https://img.shields.io/badge/BUILD-0x7F800000-7C3AED?style=for-the-badge](https://img.shields.io/badge/BUILD-0x7F800000-7C3AED?style=for-the-badge)" alt="Build: infinity" /> \</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=pranavekannan1&label=PROFILE+OBSERVATIONS&color=8B5CF6&style=for-the-badge](https://komarev.com/ghpvc/?username=pranavekannan1\&label=PROFILE+OBSERVATIONS\&color=8B5CF6\&style=for-the-badge)" alt="Profile views" />   \<img src="[https://img.shields.io/badge/STATUS-EXPERIMENTING-06B6D4?style=for-the-badge](https://img.shields.io/badge/STATUS-EXPERIMENTING-06B6D4?style=for-the-badge)" alt="Experimenting" />   \<img src="[https://img.shields.io/badge/BUILD-0x7F800000-7C3AED?style=for-the-badge](https://img.shields.io/badge/BUILD-0x7F800000-7C3AED?style=for-the-badge)" alt="Build infinity" /> \</p>
 
 \<h1 align="center">PRANAVE KANNAN\</h1>
 
@@ -76,26 +70,22 @@ class Pranave:
 ### `0x7F800000` — Beyond the Representable
 
 - **The pursuit of understanding:** An indefinitely continuing attempt to comprehend the systems, mechanisms, and phenomena that constitute the observable universe, despite the rather inconvenient limitation of having only one lifetime.
-
 - **The art of deconstruction:** Observing complex systems, identifying their constituent mechanisms, and reconstructing their underlying logic into comprehensible mental models.
-
 - **The experimental imperative:** Treating unfamiliar technologies as opportunities for investigation rather than intimidating collections of undocumented abstractions.
-
 - **The constructive instinct:** Transforming imagination into executable propositions, functional applications, and occasionally unnecessarily ambitious side projects.
-
-- **The preservation of absurdity:** Maintaining a healthy appreciation for intellectual humour, unconventional observations, and the occasional unnecessarily elaborate explanation of an otherwise ordinary phenomenon.
+- **The preservation of absurdity:** Maintaining a healthy appreciation for intellectual humour, unconventional observations, and unnecessarily elaborate explanations of ordinary phenomena.
 
 ---
 
 ## `03` / INTERESTS BEYOND THE TERMINAL
 
-| Inclination                    | Interpretation                                                                                                                                |
-| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| ⌨️ **Technology & Software**   | Investigating the artificial mechanisms constructed by humanity, from elementary computational instructions to elaborate distributed systems. |
-| 🤖 **Artificial Intelligence** | Exploring the relationship between computational models, human knowledge, information retrieval, and increasingly autonomous software.        |
-| 🎨 **Visual Composition**      | Experimenting with typography, visual hierarchy, interface aesthetics, and the art of making digital experiences feel intentional.            |
-| 🧩 **Problem Solving**         | Decomposing seemingly intimidating complications into smaller propositions that can be systematically investigated.                           |
-| 🌐 **Linguistic Experiments**  | Occasionally transforming uncomplicated English sentences into unnecessarily elaborate lexical constructions.                                 |
+| Inclination                    | Interpretation                                                                                                    |
+| ------------------------------ | ----------------------------------------------------------------------------------------------------------------- |
+| ⌨️ **Technology & Software**   | Investigating artificial mechanisms, from elementary computational instructions to elaborate distributed systems. |
+| 🤖 **Artificial Intelligence** | Exploring computational models, information retrieval, human knowledge, and autonomous software.                  |
+| 🎨 **Visual Composition**      | Experimenting with typography, visual hierarchy, interface aesthetics, and digital experiences.                   |
+| 🧩 **Problem Solving**         | Decomposing complicated problems into smaller propositions that can be systematically investigated.               |
+| 🌐 **Linguistic Experiments**  | Transforming uncomplicated English sentences into unnecessarily elaborate lexical constructions.                  |
 
 ---
 
@@ -105,7 +95,9 @@ class Pranave:
 
 ### I. Languages & Structural Foundations
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,js,html,css,ts](https://skillicons.dev/icons?i=python,js,html,css,ts)" alt="Python, JavaScript, HTML, CSS and TypeScript" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,html,css,ts](https://skillicons.dev/icons?i=python,js,html,css,ts)" alt="Python, JavaScript, HTML, CSS and TypeScript" />
+\</p>
 
 ### II. Frameworks & Application Engineering
 
@@ -134,7 +126,9 @@ class Pranave:
 
 ### V. Development Environment & Utilities
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=vscode,git,github,postman,windows,linux,bash,docker](https://skillicons.dev/icons?i=vscode,git,github,postman,windows,linux,bash,docker)" alt="VS Code, Git, GitHub, Postman, Windows, Linux, Bash and Docker" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,git,github,postman,windows,linux,bash,docker](https://skillicons.dev/icons?i=vscode,git,github,postman,windows,linux,bash,docker)" alt="VS Code, Git, GitHub, Postman, Windows, Linux, Bash and Docker" />
+\</p>
 
 ---
 
@@ -144,8 +138,6 @@ class Pranave:
 
 My preferred engineering exercises generally originate from an innocent question and gradually develop into considerably larger investigations.
 
-Some of my current areas of experimentation:
-
 | Investigation                | Objective                                                                                           |
 | ---------------------------- | --------------------------------------------------------------------------------------------------- |
 | **AI Resume Analyzer**       | Exploring document processing, backend services, and LLM-assisted resume analysis.                  |
@@ -153,8 +145,6 @@ Some of my current areas of experimentation:
 | **AI Code Agents**           | Experimenting with programmatic reasoning, repository context, and automated development workflows. |
 | **Intelligent Applications** | Combining conventional application engineering with AI-powered capabilities.                        |
 | **Web Experiences**          | Developing interactive interfaces and exploring modern frontend architectures.                      |
-
-More experiments, implementations, and their corresponding source code reside within my repositories.
 
 \<p align="center">
 &#x20; \<a href="[https://github.com/pranavekannan1?tab=repositories](https://github.com/pranavekannan1?tab=repositories)">
@@ -252,3 +242,4 @@ An excellent reason to keep building.
 &#x20; \<br />
 &#x20; \<sub>QUESTION THE SYSTEM. UNDERSTAND THE MECHANISM. REDEFINE THE POSSIBILITIES.\</sub>
 \</p>
+
