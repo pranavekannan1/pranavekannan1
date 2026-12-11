@@ -1,378 +1,250 @@
 <p align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Pranave Kannan"/>
+  <img src="assets/profile-banner.png" alt="Pranave Kannan — Reality is an interface. Curiosity is the runtime." width="100%" />
 </p>
 
-<h1 align="center">PRANAVE.OS</h1>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=pranavekannan1&label=PROFILE+OBSERVATIONS&color=8B5CF6&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/badge/STATUS-EXPERIMENTING-06B6D4?style=for-the-badge" alt="Experimenting" />
+  <img src="https://img.shields.io/badge/BUILD-0x7F800000-7C3AED?style=for-the-badge" alt="Build infinity" />
+</p>
 
-<h3 align="center">
-Reality is an interface. Curiosity is the runtime.
-</h3>
+<h1 align="center">PRANAVE KANNAN</h1>
+
+<h3 align="center">Reality is an interface. Curiosity is the runtime.</h3>
 
 <p align="center">
-  <code>observe();</code>
-  <code>question();</code>
-  <code>experiment();</code>
+  <code>observe();</code> &nbsp;
+  <code>question();</code> &nbsp;
+  <code>experiment();</code> &nbsp;
   <code>create();</code>
 </p>
 
+<p align="center">
+  <i>"The universe does not provide source code. It provides behaviour, constraints, and an invitation to reverse-engineer the experience."</i>
+</p>
+
 ---
 
-# 00 / BOOT SEQUENCE
+## `00` / BOOT SEQUENCE
 
 ```bash
-$ boot system
+$ whoami
+Pranave Kannan
 
-Loading Curiosity Engine.............OK
-Loading Question Generator..........OK
-Loading Experimental Runtime........OK
-Loading Software Engineering........OK
-Loading Infinite Possibilities......OK
+$ cat /etc/developer.conf
 
-System Status: ONLINE
+IDENTITY       = Software Engineer in Progress
+PRIMARY_MODE   = Curiosity
+OPERATING_MODE = Experimental
+DEBUG_LEVEL    = Permanent
+MEMORY         = Insufficient for everything interesting
+UPTIME         = Until the next unexplored idea
 ```
 
-```yaml
-host:
-  name: Pranave Kannan
+## `01` / THE ENTITY BEHIND THE EXECUTION
 
-identity:
-  role: Software Engineer in Progress
-  specialization: Building ideas into software
-  mode: Experimental
+Greetings, fellow inhabitants of the computational ecosystem.
 
-system:
-  curiosity: infinite
-  certainty: under_review
-  imagination: enabled
-  debug: always_on
+I am Pranave Kannan, an aspiring Software Engineer, an enthusiastic investigator of digital mechanisms, and a rather persistent participant in the never-ending process of understanding how things work.
 
-uptime:
-  until_next_interesting_problem
-```
+My fascination lies not merely in the construction of software, but in the invisible reasoning that makes its existence possible — the architecture behind an application, the logic beneath an algorithm, the communication between independent systems, and the extraordinary things that emerge when seemingly unrelated technologies are brought together.
 
----
+I find considerable satisfaction in converting abstract curiosities into tangible implementations. A passing question frequently becomes an experiment, an experiment occasionally becomes an application, and an application has an unfortunate tendency to introduce several new questions.
 
-# 01 / THE OPERATOR
+My interests currently orbit around software engineering, web technologies, artificial intelligence, and the intersection of computational logic with creative expression.
 
-Greetings, traveler.
+I am less interested in pretending to know everything than in discovering how much there is left to understand.
 
-I am Pranave Kannan.
+```python
+class Pranave:
+    curiosity = float("inf")
+    knowledge = 0
+    status = "continuously evolving"
 
-A software engineer in progress.
-
-My interests extend beyond writing code.
-
-I am fascinated by the mechanisms hidden beneath everyday technology.
-
-Questions often become experiments.
-
-Experiments occasionally become projects.
-
-Projects inevitably become larger experiments.
-
-I enjoy exploring:
-
-- Software Engineering
-- Artificial Intelligence
-- System Design
-- Modern Web Technologies
-- Intelligent Applications
-- Human-Computer Interaction
-- Research & Innovation
-
-The objective is not merely to build software.
-
-The objective is to understand why software works.
-
----
-
-# 02 / CORE DIRECTIVES
-
-## Directive 01
-
-Understand systems before using them.
-
----
-
-## Directive 02
-
-Treat complexity as a puzzle rather than an obstacle.
-
----
-
-## Directive 03
-
-Convert curiosity into implementation.
-
----
-
-## Directive 04
-
-Continuously question assumptions.
-
----
-
-## Directive 05
-
-Never stop learning.
-
----
-
-# 03 / THE INFINITY REGISTER
-
-```text
-0x7F800000
-```
-
-IEEE-754 Positive Infinity.
-
-A personal symbol.
-
-A reminder that:
-
-- Every answer reveals new questions.
-- Every system hides another layer.
-- Every solution exposes deeper complexity.
-- Understanding approaches infinity.
-
----
-
-# 04 / ACTIVE PROCESSES
-
-```text
-PID    PROCESS
-
-0001   Exploring AI Systems
-0002   Building Full Stack Applications
-0003   Investigating Software Architectures
-0004   Training Better Problem Solving Skills
-0005   Reverse Engineering Curiosity
-0006   Learning New Technologies
-0007   Creating Experimental Projects
+    def existence(self):
+        while True:
+            self.knowledge += investigate()
+            idea = experiment()
+            implementation = build(idea)
+            inspect(debug(implementation))
 ```
 
 ---
 
-# 05 / TECHNOLOGY CONSTELLATION
+## `02` / INDIVIDUALISTIC IMPETUS
 
-### Languages
+### `0x7F800000` — Beyond the Representable
 
-![Languages](https://skillicons.dev/icons?i=python,js,ts,html,css)
-
-### Frontend
-
-![Frontend](https://skillicons.dev/icons?i=react,nextjs)
-
-### Backend
-
-![Backend](https://skillicons.dev/icons?i=nodejs,express,fastapi)
-
-### Databases
-
-![Database](https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase)
-
-### AI / Machine Learning
-
-![AI](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)
-
-### Tools
-
-![Tools](https://skillicons.dev/icons?i=vscode,git,github,postman,docker,linux,bash)
+- **The pursuit of understanding:** An indefinitely continuing attempt to comprehend the systems, mechanisms, and phenomena that constitute the observable universe, despite the rather inconvenient limitation of having only one lifetime.
+- **The art of deconstruction:** Observing complex systems, identifying their constituent mechanisms, and reconstructing their underlying logic into comprehensible mental models.
+- **The experimental imperative:** Treating unfamiliar technologies as opportunities for investigation rather than intimidating collections of undocumented abstractions.
+- **The constructive instinct:** Transforming imagination into executable propositions, functional applications, and occasionally unnecessarily ambitious side projects.
+- **The preservation of absurdity:** Maintaining a healthy appreciation for intellectual humour, unconventional observations, and unnecessarily elaborate explanations of ordinary phenomena.
 
 ---
 
-# 06 / CURRENT INVESTIGATIONS
+## `03` / INTERESTS BEYOND THE TERMINAL
 
-## AI Research Agent
-
-Designing systems capable of discovering, organizing,
-and reasoning over information.
-
-Status:
-
-```text
-[██████████░░░░░░░░░] ACTIVE
-```
+| Inclination | Interpretation |
+|---|---|
+| ⌨️ **Technology & Software** | Investigating artificial mechanisms, from elementary computational instructions to elaborate distributed systems. |
+| 🤖 **Artificial Intelligence** | Exploring computational models, information retrieval, human knowledge, and autonomous software. |
+| 🎨 **Visual Composition** | Experimenting with typography, visual hierarchy, interface aesthetics, and digital experiences. |
+| 🧩 **Problem Solving** | Decomposing complicated problems into smaller propositions that can be systematically investigated. |
+| 🌐 **Linguistic Experiments** | Transforming uncomplicated English sentences into unnecessarily elaborate lexical constructions. |
 
 ---
 
-## AI Resume Analyzer
+## `04` / THE TECHNOLOGICAL ARSENAL
 
-Exploring intelligent document processing and automated evaluation.
+*An inventory of instruments participating in the transformation of abstract intentions into executable reality. Familiarity varies; mastery is not presumed.*
 
-Status:
+### I. Languages & Structural Foundations
 
-```text
-[████████████░░░░░░░] EXPANDING
-```
-
----
-
-## AI Code Agents
-
-Investigating code-aware reasoning systems.
-
-Status:
-
-```text
-[████████░░░░░░░░░░░] EXPERIMENTAL
-```
-
----
-
-## Intelligent Applications
-
-Combining traditional software engineering with AI capabilities.
-
-Status:
-
-```text
-[██████████████░░░░░] BUILDING
-```
-
----
-
-# 07 / RESEARCH ARCHIVE
-
-### Realtime Rendering with ML-Enhanced Materials
-
-Published Research Work
-
-Topics:
-
-- Machine Learning
-- Real-Time Rendering
-- Computer Graphics
-- Computational Materials
-
-Research represents curiosity formalized into documentation.
-
----
-
-# 08 / OBSERVATION LOG
-
-```text
-Observation #018
-
-Complex systems are often simple ideas
-stacked repeatedly.
-
-Observation #071
-
-Most bugs are misunderstandings
-between intention and implementation.
-
-Observation #112
-
-An application is simply a hypothesis
-made executable.
-
-Observation #256
-
-Curiosity scales infinitely better
-than certainty.
-
-Observation #512
-
-Understanding is asymptotic.
-```
-
----
-
-# 09 / THE EXPERIMENTAL LABORATORY
-
-Recent categories of exploration:
-
-- AI Agents
-- RAG Systems
-- MCP Integrations
-- Full Stack Applications
-- Research Automation
-- Modern Frontend Development
-- Developer Tooling
-- Human-Centered Software
-
-Every repository is an experiment.
-
-Some succeed.
-
-Some fail.
-
-Both are useful.
-
----
-
-# 10 / GITHUB METRICS
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=pranavekannan1&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranavekannan1&layout=compact&theme=tokyonight&hide_border=true"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,ts" alt="Python, JavaScript, HTML, CSS and TypeScript" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=pranavekannan1&theme=tokyonight&hide_border=true"/>
+### II. Frameworks & Application Engineering
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,react,nextjs,nodejs,express" alt="FastAPI, React, Next.js, Node.js and Express" />
+</p>
+
+### III. Data Persistence & Storage
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase" alt="MongoDB, MySQL, PostgreSQL and Firebase" />
+</p>
+
+### IV. Artificial Intelligence & Intelligent Systems
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" alt="PyTorch, TensorFlow and Scikit-learn" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/LLMs-8B5CF6?style=for-the-badge" alt="LLMs" />
+  <img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/AI_AGENTS-6D28D9?style=for-the-badge" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/MCP-0891B2?style=for-the-badge" alt="MCP" />
+</p>
+
+### V. Development Environment & Utilities
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,postman,windows,linux,bash,docker" alt="VS Code, Git, GitHub, Postman, Windows, Linux, Bash and Docker" />
 </p>
 
 ---
 
-# 11 / TRANSMISSION CHANNELS
+## `05` / EXPERIMENTAL LABORATORY
+
+*Where theoretical curiosity encounters practical implementation.*
+
+My preferred engineering exercises generally originate from an innocent question and gradually develop into considerably larger investigations.
+
+| Investigation | Objective |
+|---|---|
+| **AI Resume Analyzer** | Exploring document processing, backend services, and LLM-assisted resume analysis. |
+| **AI Research Agents** | Investigating research automation, intelligent workflows, and MCP-based tool integration. |
+| **AI Code Agents** | Experimenting with programmatic reasoning, repository context, and automated development workflows. |
+| **Intelligent Applications** | Combining conventional application engineering with AI-powered capabilities. |
+| **Web Experiences** | Developing interactive interfaces and exploring modern frontend architectures. |
 
 <p align="center">
-
-<a href="https://pranavekannan1.github.io/">
-Portfolio
-</a>
-•
-<a href="https://www.linkedin.com/in/pranave-kannan-872183287/">
-LinkedIn
-</a>
-•
-<a href="https://github.com/pranavekannan1">
-GitHub
-</a>
-
+  <a href="https://github.com/pranavekannan1?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE_THE_REPOSITORIES-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
+  </a>
 </p>
-
-Signal reception available.
 
 ---
 
-# 12 / FINAL SYSTEM MESSAGE
+## `06` / THE OBSERVATORY
+
+*An empirical representation of interactions with the GitHub ecosystem. Numbers are interesting; they are not a substitute for understanding.*
+
+### ◈ Annual Contribution Topography
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pranavekannan1&bg_color=0B1020&color=C4B5FD&line=8B5CF6&point=22D3EE&area=true&area_color=312E81&hide_border=true&custom_title=THE%20CONTRIBUTION%20TIMELINE" width="100%" alt="GitHub contribution timeline" />
+</p>
+
+### ◈ Computational Statistics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=pranavekannan1&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B1020&title_color=C4B5FD&text_color=CBD5E1&icon_color=22D3EE&rank_icon=github" alt="GitHub statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranavekannan1&layout=compact&hide_border=true&bg_color=0B1020&title_color=C4B5FD&text_color=CBD5E1" alt="Most used programming languages" />
+</p>
+
+### ◈ Temporal Commit Distribution
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=pranavekannan1&theme=github_dark&utcOffset=5.5" alt="Commit activity by hour in Indian Standard Time" />
+</p>
+
+### ◈ Persistence Protocol
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=pranavekannan1&theme=tokyonight&hide_border=true&background=0B1020&ring=8B5CF6&fire=22D3EE&currStreakLabel=C4B5FD" alt="GitHub contribution streak" />
+</p>
+
+### ◈ Contribution Summary
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pranavekannan1&theme=github_dark" width="100%" alt="GitHub profile contribution summary" />
+</p>
+
+---
+
+## `07` / EXTERNAL CONNECTIONS
+
+*The physical world is not the only place where an identity can maintain an address.*
+
+<p align="center">
+  <a href="https://pranavekannan1.github.io/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/pranave-kannan-872183287/">
+    <img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/pranavekannan1">
+    <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+---
+
+## `08` / A MESSAGE FROM THE MACHINE
 
 ```javascript
 const reality = Object.freeze({
     sourceCode: undefined,
     observableBehaviour: "under investigation",
-    possibilities: Infinity,
+    possibleInterpretations: Infinity,
     certainty: "subject to revision",
-    developer: "still learning"
+    developer: "still debugging"
 });
 
 console.log("The investigation continues...");
 ```
 
-There are more systems than can be explored.
+> "Perhaps the objective is not to understand everything, but to remain sufficiently curious that the unknown never becomes uninteresting."
 
-More ideas than can be implemented.
+There are more systems to investigate than there are hours available to investigate them. There are more ideas than there are opportunities to implement them. And there will invariably be another exception waiting immediately after the current one has been resolved.
 
-More questions than can be answered.
+An unfortunate limitation of existence.
 
-Good.
-
-That means the adventure is not over.
+An excellent reason to keep building.
 
 ---
 
 <p align="center">
-
-QUESTION THE SYSTEM
-
-UNDERSTAND THE MECHANISM
-
-REDEFINE THE POSSIBILITIES
-
-∞
-
+  <sub>This document is a human-readable serialization of thoughts, experiments, and computational curiosities — translated from electrical impulses into character encodings and subsequently interpreted by a silicon-based rendering apparatus.</sub>
 </p>
 
+<p align="center">
+  <strong>© 2026 · PRANAVE KANNAN</strong>
+  <br />
+  <sub>QUESTION THE SYSTEM. UNDERSTAND THE MECHANISM. REDEFINE THE POSSIBILITIES.</sub>
+</p>
