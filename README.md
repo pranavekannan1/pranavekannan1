@@ -1,164 +1,113 @@
-# PRANAVE KANNAN
+<p align="center">
+  <img src="assets/profile-banner.png" alt="Pranave Kannan — Reality is an interface. Curiosity is the runtime." width="100%" />
+</p><p align="center">
+  <img src="https://komarev.com/ghpvc/?username=pranavekannan1&label=PROFILE%20OBSERVATIONS&color=8B5CF6&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/badge/STATUS-EXPERIMENTING-06B6D4?style=for-the-badge" alt="Status: experimenting" />
+</p><h1 align="center">PRANAVE KANNAN</h1>
+<h3 align="center">Reality is an interface. Curiosity is the runtime.</h3><p align="center">
+  <code>systems();</code> &nbsp; <code>question();</code> &nbsp; <code>experiment();</code> &nbsp; <code>repeat();</code>
+</p>“The universe does not provide source code. It provides behaviour, constraints, and an invitation to investigate.”
 
-### `Reality is an interface. Curiosity is the runtime.`
+01 — SYSTEM IDENTIFICATION
+I am Pranave Kannan, an aspiring Software Engineer interested in the mechanisms that make software, systems, and intelligent applications work.
 
-```bash
-$ sudo apt install curiosity
-$ ./initialize.sh --mode=experimental
-```
+I am drawn to the space between an idea and its implementation: the reasoning that shapes an algorithm, the architecture that holds an application together, and the tiny decisions that determine whether a system behaves as intended.
 
-> "Existence is a collection of systems. Understanding them is an endless experiment."
+My usual method is uncomplicated: become curious about something, investigate how it works, build a small experiment, encounter an unexpected exception, and learn considerably more than the original task required.
 
----
-
-### ◈ SYSTEM IDENTIFICATION
-
-I am Pranave Kannan, an aspiring Software Engineer whose curiosity frequently exceeds the practical limitations of available time and computational resources.
-
-I find myself fascinated by the invisible mechanisms governing the visible world — from the deterministic elegance of algorithms to the seemingly unpredictable behaviour of human reasoning.
-
-My interests reside at the intersection of software engineering, artificial intelligence, computational logic, and digital creation. I enjoy investigating unfamiliar technologies, constructing experimental applications, and transforming abstract propositions into tangible implementations.
-
-I do not particularly subscribe to the notion that understanding something requires merely knowing how to operate it. I would rather investigate its internal mechanisms, discover its limitations, and occasionally challenge the assumptions upon which it was constructed.
-
-```python
-class Existence:
+I am particularly interested in software engineering, web development, and applied AI. I prefer understanding the machinery behind an abstraction instead of treating it as magic — although, occasionally, the abstraction is behaving suspiciously like magic.
+class Pranave:
     curiosity = float("inf")
-    knowledge = 0
-    limitations = "Yet to be discovered"
+    current_state = "learning_by_building"
 
-    def evolve(self):
-        while True:
-            self.knowledge += investigate()
-            experiment()
-            construct()
-            reconsider()
-```
-
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=pranavekannan1&label=OBSERVATIONS&color=0e7490&style=for-the-badge](https://komarev.com/ghpvc/?username=pranavekannan1\&label=OBSERVATIONS\&color=0e7490\&style=for-the-badge)" alt="Profile views"/>
-\</p>
-
----
-
-### ∞ COGNITIVE CONFIGURATION
-
-**`0x7F800000 // POSITIVE_INFINITY`**
-
-- **Intellectual Curiosity:** An ongoing attempt to comprehend the underlying mechanisms of technologies, systems, and phenomena that constitute the observable universe.
-- **Computational Reasoning:** Decomposing disproportionately complicated problems into smaller, logically comprehensible computational propositions.
-- **Experimental Instinct:** Exploring unfamiliar paradigms through practical implementation rather than exclusively depending upon theoretical familiarity.
-- **Creative Construction:** Translating conceptual abstractions into functional applications, interfaces, and technological experiments.
-- **Existential Humour:** Maintaining a questionable tendency to perceive ordinary circumstances through unnecessarily complicated technical analogies.
-
----
-
-### ⌘ AREAS OF INVESTIGATION
-
-| Domain                     | Particular fascination                            |
-| -------------------------- | ------------------------------------------------- |
-| 🐍 Programming             | Computational logic and algorithmic reasoning     |
-| 🤖 Artificial Intelligence | LLMs, RAG, AI agents and intelligent systems      |
-| 🌐 Web Engineering         | Interfaces, application architecture and APIs     |
-| ⚙️ Systems                 | Software architecture, automation and integration |
-| 🎨 Digital Creation        | Visual hierarchy, interface aesthetics and design |
-
----
-
-### ⚒️ TECHNOLOGICAL INSTRUMENTARIUM
-
-*The collection of computational instruments with which I attempt to impose logical order upon digital chaos.*
-
-**Languages**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,html,css](https://skillicons.dev/icons?i=python,js,html,css)" />
-\</p>
-
-**Frameworks & Libraries**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=fastapi,react,nextjs,nodejs,express](https://skillicons.dev/icons?i=fastapi,react,nextjs,nodejs,express)" />
-\</p>
-
-**Databases & Data Systems**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase](https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase)" />
-\</p>
-
-**Artificial Intelligence & Machine Learning**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)" />
-\</p>
-
-**Open-Source Development Instruments**
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,linux,bash,docker](https://skillicons.dev/icons?i=git,github,vscode,postman,linux,bash,docker)" /> \</p>
-
----
-
-### 🧪 ONGOING EXPERIMENTS
-
-An assortment of engineering undertakings originating from curiosity, practical necessity, and occasionally an inability to leave an interesting idea unexplored.
-
-- **AI Engineering:** Investigating the architectural foundations of intelligent applications, LLM integration, and retrieval-based systems.
-- **Agentic Systems:** Exploring autonomous workflows, tool orchestration, and Model Context Protocol.
-- **Application Engineering:** Developing backend services, APIs, and interactive web applications.
-- **Computational Experiments:** Constructing small-scale projects to investigate unfamiliar technologies and validate conceptual assumptions.
-
----
-
-### ◉ THE DIGITAL FOOTPRINT
-
-*An imperfect numerical representation of my continued interaction with the computational ecosystem.*
-
-**Yearly contribution activity**
+    def investigate(self, concept):
+        while not concept.understood:
+            concept = study(concept)
+            concept = experiment(concept)
+            concept = debug(concept)
+        return concept
+02 — COGNITIVE CONFIGURATION
+0x7F800000 // POSITIVE_INFINITY
+- Systems thinking: Looking beyond the visible interface to understand the components, dependencies, and logic underneath.
+- Computational curiosity: Exploring how a problem can be represented, decomposed, and translated into executable instructions.
+- Experimental disposition: Learning unfamiliar technologies through small, working prototypes rather than passive observation alone.
+- Constructive instinct: Turning ideas into applications, tools, and experiments that can be tested in the real world.
+- Aesthetic reasoning: Appreciating the relationship between visual hierarchy, usability, and the experience of interacting with software.
+03 — FIELDS OF INVESTIGATION
+Field	Current line of inquiry
+🐍 Programming	Python, JavaScript, problem solving, and computational logic
+🌐 Web engineering	HTML, CSS, frontend development, backend services, and APIs
+🤖 Applied AI	Large Language Models, RAG, AI applications, and agentic workflows
+🔌 Tool integration	Model Context Protocol (MCP), APIs, and application connectivity
+🎨 Digital design	Interface composition, visual hierarchy, and interaction design
 
 
-
-**GitHub statistics**
-
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=pranavekannan1&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=pranavekannan1\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pranavekannan1&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=pranavekannan1\&layout=compact\&hide_border=true\&theme=transparent)" /> \</p>
-
-**Consistency of computational activity**
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=pranavekannan1&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=pranavekannan1\&theme=transparent\&hide_border=true)" /> \</p>
-
----
-
-### 🌐 AN EXTERNAL INTERFACE
-
-*For those interested in exploring my activities beyond this particular repository.*
-
-- **Portfolio:** [pranavekannan1.github.io](https://pranavekannan1.github.io/)
-- **LinkedIn:** [Pranave Kannan](https://www.linkedin.com/in/pranave-kannan-872183287/)
-- **GitHub:** [@pranavekannan1](https://github.com/pranavekannan1)
-
----
-
-### 0xDEADBEEF — TERMINATION NOTICE
-
-```javascript
+04 — TECHNOLOGICAL INSTRUMENTS
+The current collection of tools used to turn abstract intentions into running processes. This inventory is a work in progress, not a claim of mastery over every item.
+Languages & web foundations
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Python, JavaScript, HTML and CSS" />
+</p>Frameworks & application development
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,react,nextjs,nodejs" alt="FastAPI, React, Next.js and Node.js" />
+</p>AI & intelligent application concepts
+<p>
+  <img src="https://img.shields.io/badge/LLMs-8B5CF6?style=for-the-badge" alt="Large Language Models" />
+  <img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" alt="Retrieval Augmented Generation" />
+  <img src="https://img.shields.io/badge/AI%20Agents-6D28D9?style=for-the-badge" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/MCP-0891B2?style=for-the-badge" alt="Model Context Protocol" />
+</p>Development environment & utilities
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,postman,windows,linux" alt="VS Code, Git, GitHub, Postman, Windows and Linux" />
+</p>05 — ACTIVE EXPERIMENTS
+My projects generally begin as small questions and occasionally develop into larger engineering investigations.
+- AI application development — exploring how language models can be integrated into useful applications.
+- Retrieval-Augmented Generation — investigating how external knowledge can be retrieved and incorporated into LLM workflows.
+- Agentic systems & MCP — experimenting with tool-using assistants and structured connections between models and software.
+- Backend engineering — building APIs and services with Python and FastAPI.
+- Web development — learning and building with HTML, CSS, JavaScript, React, and Next.js.
+For the latest implementations, experiments, and source code, visit the repositories pinned on my GitHub profile.
+06 — THE DIGITAL FOOTPRINT
+An assortment of metrics describing public GitHub activity. These instruments report repository data; they are not a measurement of intelligence, productivity, or the number of bugs successfully negotiated.
+Yearly contribution activity
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pranavekannan1&bg_color=0B1020&color=C4B5FD&line=8B5CF6&point=22D3EE&area=true&hide_border=true" alt="Yearly GitHub contribution activity graph" width="100%" />
+</p>GitHub statistics & language distribution
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=pranavekannan1&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0B1020&title_color=C4B5FD&text_color=CBD5E1&icon_color=22D3EE" alt="GitHub statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranavekannan1&layout=compact&hide_border=true&bg_color=0B1020&title_color=C4B5FD&text_color=CBD5E1" alt="Most used programming languages" />
+</p>Commit patterns — local time (UTC +05:30)
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=pranavekannan1&theme=github_dark&utcOffset=5.5" alt="GitHub productive time and commit patterns" />
+</p>Contribution streak
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=pranavekannan1&theme=tokyonight&hide_border=true&background=0B1020&ring=8B5CF6&fire=22D3EE&currStreakLabel=C4B5FD" alt="GitHub contribution streak" />
+</p>07 — EXTERNAL INTERFACES
+Other endpoints through which my work and professional activity can be explored.
+<p align="center">
+  <a href="https://pranavekannan1.github.io/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/pranave-kannan-872183287/">
+    <img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/pranavekannan1">
+    <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>08 — PROCESS TERMINATION (NOT REALLY)
 const reality = {
-    source: "Unknown",
-    interpretation: "Subjective",
-    possibilities: Infinity,
-    developer: "Still debugging"
+  sourceCode: "not provided",
+  observableBehaviour: "under investigation",
+  possibleInterpretations: Infinity,
+  currentDeveloperState: "still debugging"
 };
 
-console.log("The investigation continues...");
-```
-
-*There are an infinite number of things worth understanding, a finite amount of time available to understand them, and absolutely no compelling reason to stop experimenting.*
-
----
-
-\<sub>This document is a human-readable serialization of thoughts, abstractions, and computational curiosities, transmitted through electrical impulses, encoded into characters, and eventually rendered by a silicon-based interpretation engine.\</sub>
-
-\<p align="center">
-&#x20; \<b>© 2026 · PRANAVE KANNAN\</b>\<br/>
-&#x20; \<sub>NO SYSTEM IS TOO COMPLEX TO QUESTION.\</sub>
-\</p>
-
+console.log("The investigation continues.");
+There are more systems to understand than there are hours available to understand them. This is not a particularly efficient arrangement, but it is an excellent reason to remain curious.
+<p align="center">
+  <sub>This document is a human-readable representation of thoughts, experiments, and computational curiosities — encoded into characters, transmitted across networks, and interpreted by a silicon-based machine.</sub>
+  <br /><br />
+  <strong>© 2026 · PRANAVE KANNAN</strong>
+  <br />
+  <sub>QUESTION THE SYSTEM. UNDERSTAND THE MECHANISM. BUILD SOMETHING.</sub>
+</p>
