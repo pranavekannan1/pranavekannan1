@@ -1,7 +1,3 @@
-# Hi, I'm Pranave Kannan 👋
-
-### Software Developer | AI Engineer | Full-Stack Developer | Technology Enthusiast
-
 # Salutations, Computational Organisms. 👾
 
 ```bash
@@ -14,6 +10,10 @@ My intellectual excursions predominantly involve persuading machines to execute 
 
 My relationship with software development can be summarised as an uninterrupted sequence of curiosity, implementation, exceptions, and reluctant enlightenment.
 
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=pranavekannan1&label=VISITORS&color=0e7490&style=for-the-badge" alt="Profile views" />
+</p>
+
 ---
 
 ### ∴ Computational Disposition
@@ -24,17 +24,42 @@ My relationship with software development can be summarised as an uninterrupted 
 - JavaScriptually navigating the asynchronous labyrinth of promises, callbacks, event loops, and unexpectedly coercive type conversions.
 - Structurally articulating digital documents through HTML, whilst persuading CSS to acknowledge that visual alignment is, in fact, a fundamental human right.
 - Perpetually investigating the intricate relationship between computational logic and the beautifully inconvenient nature of human requirements.
-- Attempting to transform abstract imagination into executable manifestations without introducing an unreasonable quantity of semicolons.
 
 ---
 
-### ⌨️ Technological Inclinations
+### ⚒️ Instruments of Computational Construction
 
-- **🐍 Python:** An appreciation for readable syntax, computational experimentation, automation, and the occasional indentation-induced existential crisis.
-- **🟨 JavaScript:** Exploring the peculiar universe where `[] + {}` can become a philosophical discussion rather than a straightforward mathematical operation.
-- **🌐 HTML:** Constructing hierarchical arrangements of semantic elements, thereby giving otherwise meaningless content a structural identity.
-- **🎨 CSS:** Negotiating with cascading declarations, specificity hierarchies, flexbox geometries, and the elusive phenomenon commonly referred to as perfect alignment.
-- **⚙️ Software Engineering:** Converting conceptual abstractions into functional implementations through systematic reasoning, iterative refinement, and occasionally excessive debugging.
+*An assortment of technological apparatuses employed in the construction, orchestration, and occasional destruction of digital contraptions.*
+
+**Languages & Web Technologies**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,ts" />
+</p>
+
+**Frameworks & Libraries**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,react,nextjs,nodejs,express" />
+</p>
+
+**Databases & Infrastructure**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,firebase" />
+</p>
+
+**Artificial Intelligence & Machine Learning**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+</p>
+
+**Development Environment & Utilities**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,postman,docker,linux,bash" />
+</p>
 
 ---
 
@@ -42,13 +67,13 @@ My relationship with software development can be summarised as an uninterrupted 
 
 My preferred recreational activity involves initiating seemingly insignificant projects that gradually evolve into disproportionately ambitious engineering exercises.
 
-Current intellectual investigations include:
+Present investigations encompass:
 
 - Artificial Intelligence and Large Language Models
 - Retrieval-Augmented Generation (RAG)
-- AI Agents and Model Context Protocol (MCP)
-- Backend Engineering and API Development
-- Full-Stack Web Development
+- Autonomous Agents and Model Context Protocol (MCP)
+- Backend Architecture and API Orchestration
+- Full-Stack Application Development
 
 ---
 
@@ -83,85 +108,3 @@ const developer = {
 **Exit status:** `0`
 
 *The program works. The developer has no idea why.*
-
-# 🛠️ Tech Stack
-
-## 💻 Languages
-
-[![Languages](https://skillicons.dev/icons?i=python,javascript,typescript,html,css)](https://skillicons.dev)
-
-## 🎨 Frontend
-
-[![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,vite)](https://skillicons.dev)
-
-## ⚙️ Backend
-
-[![Backend](https://skillicons.dev/icons?i=fastapi,nodejs,express)](https://skillicons.dev)
-
-## 🤖 AI & Machine Learning
-
-**Generative AI · LLMs · AI Agents · RAG · Prompt Engineering · Computer Vision**
-
-## 🗄️ Databases
-
-[![Databases](https://skillicons.dev/icons?i=postgresql,mongodb,firebase)](https://skillicons.dev)
-
-## 🔧 Tools & Technologies
-
-[![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman)](https://skillicons.dev)
-
-## ☁️ Deployment & Cloud
-
-[![Cloud](https://skillicons.dev/icons?i=vercel,firebase)](https://skillicons.dev)
-
-**Also:** Render · DNS · Domain Management · Google Colab
-
----
-
-### Technology
-
-`Next.js` `TypeScript` `React` `FastAPI` `Python` `PostgreSQL` `SQLAlchemy` `Firebase` `Groq` `Vercel` `Render`
-
----
-
-
-# 📊 GitHub Stats
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=pranavekannan1&show_icons=true&theme=transparent"
-    height="170"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranavekannan1&layout=compact&theme=transparent"
-    height="170"
-  /
----
-
-# 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=pranavekannan1&theme=transparent"/>
-</p>
-
----
-
-# 📫 Connect With Me
-
-<p align="left">
-
-<a href="https://github.com/pranavekannan1">
-<img src="https://skillicons.dev/icons?i=github" width="45"/>
-</a>
-
-<a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/in/pranave-kannan-872183287/)">
-<img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
-</a>
-
-</p>
-
----
-
-### 💡 Building ideas into working products.
-
-**AI · Software Engineering · Full-Stack Development · Automation**
