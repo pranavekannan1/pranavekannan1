@@ -2,29 +2,87 @@
 
 ### Software Developer | AI Engineer | Full-Stack Developer | Technology Enthusiast
 
-I'm a Computer Science graduate passionate about building **practical software, AI-powered applications, and intelligent automation systems**.
+# Salutations, Computational Organisms. 👾
 
-I enjoy working across **frontend, backend, AI, databases, and cloud deployment** to turn ideas into functional products.
+```bash
+alias productivity='while true; do learn; experiment; debug; done'
+```
 
-I'm particularly interested in **Generative AI, LLMs, AI agents, full-stack development, research systems, automation, and developer tools**.
+I am an aspiring software engineer, an enthusiastic interpreter of computational abstractions, and a persistent adversary of syntactical irregularities.
+
+My intellectual excursions predominantly involve persuading machines to execute precisely formulated instructions, occasionally discovering that the machine was correct and my implementation was fundamentally questionable.
+
+My relationship with software development can be summarised as an uninterrupted sequence of curiosity, implementation, exceptions, and reluctant enlightenment.
+
+---
+
+### ∴ Computational Disposition
+
+**`0b00000001 → ∞`**
+
+- Pythonically contemplating the philosophical implications of indentation, object references, and the occasional inexplicable `None`.
+- JavaScriptually navigating the asynchronous labyrinth of promises, callbacks, event loops, and unexpectedly coercive type conversions.
+- Structurally articulating digital documents through HTML, whilst persuading CSS to acknowledge that visual alignment is, in fact, a fundamental human right.
+- Perpetually investigating the intricate relationship between computational logic and the beautifully inconvenient nature of human requirements.
+- Attempting to transform abstract imagination into executable manifestations without introducing an unreasonable quantity of semicolons.
 
 ---
 
-## 👨‍💻 About Me
+### ⌨️ Technological Inclinations
 
-* 🎓 Computer Science graduate focused on software engineering and AI
-* 🤖 Building AI-powered applications and intelligent agents
-* 🌐 Building modern full-stack web applications
-* 🧠 Exploring Generative AI, LLMs, RAG, and AI agents
-* ⚙️ Building backend systems with Python and FastAPI
-* ⚛️ Building web applications with React, Next.js, and TypeScript
-* 🔌 Working with REST APIs, authentication, databases, and cloud deployment
-* 🗄️ Working with PostgreSQL, SQLAlchemy, and Firebase
-* ☁️ Deploying applications using Vercel and Render
-* 🛠️ Using Git, GitHub, Postman, VS Code, and Google Colab
-* 🚀 Interested in turning real-world problems into practical software products
+- **🐍 Python:** An appreciation for readable syntax, computational experimentation, automation, and the occasional indentation-induced existential crisis.
+- **🟨 JavaScript:** Exploring the peculiar universe where `[] + {}` can become a philosophical discussion rather than a straightforward mathematical operation.
+- **🌐 HTML:** Constructing hierarchical arrangements of semantic elements, thereby giving otherwise meaningless content a structural identity.
+- **🎨 CSS:** Negotiating with cascading declarations, specificity hierarchies, flexbox geometries, and the elusive phenomenon commonly referred to as perfect alignment.
+- **⚙️ Software Engineering:** Converting conceptual abstractions into functional implementations through systematic reasoning, iterative refinement, and occasionally excessive debugging.
 
 ---
+
+### 🧪 Experimental Undertakings
+
+My preferred recreational activity involves initiating seemingly insignificant projects that gradually evolve into disproportionately ambitious engineering exercises.
+
+Current intellectual investigations include:
+
+- Artificial Intelligence and Large Language Models
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and Model Context Protocol (MCP)
+- Backend Engineering and API Development
+- Full-Stack Web Development
+
+---
+
+### ∞ An Infinite Loop of Acquiring Knowledge
+
+```python
+knowledge = 0
+
+while True:
+    knowledge += learn()
+    ideas = experiment(knowledge)
+    projects = build(ideas)
+    errors = debug(projects)
+```
+
+*Exception handling intentionally postponed.*
+
+---
+
+### ☠️ Final Compilation
+
+```javascript
+const developer = {
+    curiosity: Infinity,
+    motivation: "Questionably consistent",
+    bugs: "Undisclosed quantity",
+    semicolons: "Depends on the language",
+    currentActivity: "Learning something unnecessarily complicated"
+};
+```
+
+**Exit status:** `0`
+
+*The program works. The developer has no idea why.*
 
 # 🛠️ Tech Stack
 
@@ -60,172 +118,12 @@ I'm particularly interested in **Generative AI, LLMs, AI agents, full-stack deve
 
 ---
 
-# 🚀 Featured Projects
-
-## 🔬 Askforth
-
-### AI-Powered Research Agent
-
-An AI-powered research platform designed to transform a user's question into an **evidence-based research report**.
-
-### Key Features
-
-* 💬 Conversational research interface
-* 🧠 AI-powered research interview
-* 📋 Research profile generation
-* 🗺️ Automated research planning
-* 🔎 Evidence-based research workflow
-* 🌐 Web research and source collection
-* 📄 Research report generation
-* 🔗 Source citations and evidence tracking
-* 🗂️ User-specific research history
-* 🔐 Firebase authentication
-* 🗄️ PostgreSQL persistence
-* ⚡ FastAPI backend
-* ⚛️ Next.js frontend
-
 ### Technology
 
 `Next.js` `TypeScript` `React` `FastAPI` `Python` `PostgreSQL` `SQLAlchemy` `Firebase` `Groq` `Vercel` `Render`
 
 ---
 
-## 🤖 AI Code Agent
-
-### AI-Powered Codebase Improvement Agent
-
-An experimental AI engineering project designed to analyze an existing codebase and generate **implementation plans for improving applications**.
-
-### Key Features
-
-* 📂 Repository scanning
-* 🏗️ Project structure analysis
-* 🧠 Codebase context building
-* 📝 AI-generated implementation planning
-* 🔧 Code modification workflow
-* 📊 Automated reporting
-
-### Technology
-
-`Python` `LLMs` `AI Agents` `Node.js` `Express`
-
----
-
-## 💰 Expensi-Pro
-
-### Full-Stack Expense Management Application
-
-A full-stack expense management application designed to help users **track, organize, and analyze expenses** through a modern web interface.
-
-### Key Features
-
-* 💳 Expense management
-* 🏷️ Expense categorization
-* 📋 Expense tables
-* 📊 Summary dashboards
-* 📈 Data visualization
-* 🔌 REST API integration
-* 🏗️ Full-stack architecture
-* ☁️ Cloud deployment
-
-### Technology
-
-`React` `Vite` `Node.js` `Express` `JavaScript` `REST API` `Render` `Vercel`
-
----
-
-## 📄 AI Resume Analyzer
-
-### AI-Powered Resume Analysis Platform
-
-A backend system designed to process resumes and use AI to generate **structured resume insights**.
-
-### Key Features
-
-* 📤 Resume upload
-* 📑 PDF processing
-* ✅ Resume validation
-* 🤖 AI-powered analysis
-* 📊 Structured response generation
-* 🔐 Authentication
-* 🗄️ PostgreSQL persistence
-* 🔌 REST API architecture
-
-### Technology
-
-`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Firebase` `LLMs`
-
----
-
-## 🚦 SUMO Traffic Simulation
-
-### Intelligent Traffic Simulation & Analysis
-
-A traffic simulation project using **Eclipse SUMO** to model road networks and vehicle movement.
-
-### Key Areas
-
-* 🛣️ Road network generation
-* 🗺️ OpenStreetMap integration
-* 🚗 Traffic route generation
-* 🚦 Vehicle simulation
-* 🖥️ SUMO-GUI visualization
-* 📊 Traffic-flow experimentation
-
-### Technology
-
-`Eclipse SUMO` `Python` `OpenStreetMap` `TraCI`
-
----
-
-# 💼 Experience
-
-## Software Development & AI Projects
-
-### Independent / Project-Based Development
-
-* Building full-stack web applications from idea to deployment
-* Developing AI-powered applications using LLMs
-* Designing REST APIs and backend architectures
-* Implementing authentication and user-specific data systems
-* Integrating PostgreSQL databases into applications
-* Deploying applications using Vercel and Render
-* Debugging production deployment and infrastructure issues
-* Experimenting with AI agents and automated development workflows
-* Exploring practical applications of Generative AI
-
----
-
-# 🎓 Education
-
-## Bachelor of Technology — Computer Science & Engineering
-
-**2026**
-
-### Focus Areas
-
-Software Engineering · Artificial Intelligence · Web Development · Computer Science
-
----
-
-# 🧠 Research & Technical Interests
-
-My current areas of interest include:
-
-* 🤖 Generative AI
-* 🧠 Large Language Models
-* 🔗 AI Agents
-* 📚 Retrieval-Augmented Generation
-* 🔬 AI-powered research systems
-* 🌐 Full-Stack Development
-* ⚙️ Backend Engineering
-* 🔄 Software Automation
-* 🧰 Developer Tools
-* 👁️ Computer Vision
-* 🚦 Traffic Simulation
-* 💡 Intelligent Applications
-
----
 
 # 📊 GitHub Stats
 
