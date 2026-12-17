@@ -9,13 +9,6 @@
 </p>
 
 <p align="center">
-  <code>observe();</code> &nbsp;
-  <code>question();</code> &nbsp;
-  <code>experiment();</code> &nbsp;
-  <code>create();</code>
-</p>
-
-<p align="center">
   <i>"The universe does not provide source code. It provides behaviour, constraints, and an invitation to reverse-engineer the experience."</i>
 </p>
 
